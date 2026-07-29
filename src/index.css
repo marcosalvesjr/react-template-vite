@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Caso queira customizar o tema futuramente, é feito direto aqui: */
+@theme {
+  --color-primary: #3b82f6; /* Exemplo de cor customizada */
+}
